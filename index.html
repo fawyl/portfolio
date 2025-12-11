@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portfolio of fawyl - Creative designer and developer">
+    <meta name="keywords" content="portfolio, design, developer, fawyl">
+    <meta property="og:title" content="fawyl Portfolio">
+    <meta property="og:description" content="The one and only fawyl">
+    <meta property="og:type" content="website">
+    <link rel="icon" type="image/x-icon" href="pfp.jpg">
+    <title>fawyl <3</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Loading Animation -->
+    <div id="loader" class="loader">
+        <div class="loader-spinner"></div>
+    </div>
+
+    <!-- Navbar -->
+    <nav class="navbar" role="navigation" aria-label="Main navigation">
+        <div class="logo-container">
+            <div class="profile-pic-container" tabindex="0" role="button" aria-label="Profile picture">
+                <img src="pfp.jpg" alt="Profile" class="profile-pic">
+            </div>
+            <span class="logo-name">fawyl</span>
+        </div>
+
+        <button id="mobileMenuToggle" class="mobile-menu-toggle" aria-label="Toggle mobile menu" aria-expanded="false">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+
+        <div id="navLinks" class="nav-links-container">
+            <a href="#home" class="nav-link active" aria-current="page">Home</a>
+            <a href="#projects" class="nav-link">Projects</a>
+            <a href="#about" class="nav-link">About</a>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <!-- Home Section -->
+        <section id="home" class="section fade-in">
+            <!-- "Design in Details" -->
+            <p class="design-details" id="typing-text">The one and only,</p>
+
+            <!-- PORTFOLIO Text Container -->
+            <div class="portfolio-container">
+                <!-- Main Text -->
+                <h1 class="hero-font portfolio-title">
+                    <span id="hero-name">fawyl</span>
+                    <!-- Signature -->
+                    <div class="signature-container">
+                        <span class="signature-font signature-text"><3</span>
+                    </div>
+                </h1>
+            </div>
+
+            <!-- Background Glow -->
+            <div class="background-glow"></div>
+            
+            <!-- Particle Canvas -->
+            <canvas id="particleCanvas" class="particle-canvas"></canvas>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="section projects-section fade-in">
+            <h2 class="section-title">Projects</h2>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <div class="project-image"></div>
+                    <h3 class="project-title">Unicode Tag Selector</h3>
+                    <p class="project-description">A tool to help you select the correct Unicode tag for use in Minecraft.</p>
+                    <a href="#" class="project-link" aria-label="View Project One">View Project →</a>
+                </div>
+                <div class="project-card">
+                    <div class="project-image"></div>
+                    <h3 class="project-title">fawyl Client [Resource Pack]</h3>
+                    <p class="project-description">An all in one resource pack for Minecraft.</p>
+                    <a href="#" class="project-link" aria-label="View Project Two">View Project →</a>
+                </div>
+                <div class="project-card">
+                    <div class="project-image"></div>
+                    <h3 class="project-title">Coming soon!</h3>
+                    <p class="project-description">(I'm thinking of something...)</p>
+                    <a href="#" class="project-link" aria-label="View Project Three">View Project →</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="section about-section fade-in">
+            <h2 class="section-title">About</h2>
+            <div class="about-content">
+                <p class="about-text">
+                    Hey! I'm fawyl, I'm an avid Minecraft player and rookie designer. I enjoy creating custom resource packs and other Minecraft related projects. I'm currently a student at the University of Babbur, Ohio. 
+                </p>
+                <p class="about-text">
+                    Thanks for visiting my portfolio!
+                </p>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Scroll to Top Button -->
+    <button id="scrollToTop" class="scroll-to-top" aria-label="Scroll to top" title="Scroll to top">
+        ↑
+    </button>
+
+    <!-- Footer -->
+    <footer class="footer" role="contentinfo">
+        <div class="footer-content">
+            <p class="footer-text">© 2025 fawyl. All rights reserved.</p>
+            <div class="social-links">
+                <a href="#" class="social-link" aria-label="GitHub">GitHub</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
